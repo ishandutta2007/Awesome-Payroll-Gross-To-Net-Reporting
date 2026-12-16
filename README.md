@@ -65,7 +65,7 @@ The **Global Payroll & HR Outsourcing market** is estimated at **$30–35 billio
 
 ## Open-Source GitHub Projects 💻
 
-| Project | Stars | License | Description |
+| Project | GitHub_Stars | License | Description |
 |---------|-------|---------|-------------|
 | **[Odoo HR Payroll Community](https://github.com/odoo/odoo)** | [![Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | LGPL-3.0 | Open-source payroll module for Odoo Community Edition with **Salary Rules** (Python code, percentages, fixed amounts for earnings/deductions), **Salary Structures** (hierarchical rule groups by designation), **Employee Payslips** (automatic calculation of basic pay, allowances, deductions, net wage), and **Payslip Batches** (bulk processing for departments/companies). **Contribution Registers** and **Payroll Reports & Analysis** (PDF payslips, Pivot/Graph views). **Worked days & leaves integration** automatically calculates unpaid leaves for exact wage adjustments. **Multi-company support** for distinct payroll structures across companies. **Best for**: organizations on Odoo wanting G2N calculation and reporting within their ERP. |
 | **[Frappe HR](https://github.com/frappe/hrms)** | [![Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) | GPL-3.0 | Open-source HR and payroll platform with **Payroll Entry** that creates salary slips, books salary cost in Journal Entry, and creates bank entry for net salaries—a G2N-to-accounting pipeline. Includes salary structure, tax computation, loan/advance management, and statutory compliance for multiple countries. **Best for**: organizations wanting a full HRMS with payroll and accounting integration. |
@@ -74,7 +74,7 @@ The **Global Payroll & HR Outsourcing market** is estimated at **$30–35 billio
 | **[Payroll-Calculator](https://github.com/opensourcepayroll/payroll-calculator)** | [![Stars](https://img.shields.io/github/stars/opensourcepayroll/payroll-calculator?style=social&color=white)](https://github.com/opensourcepayroll/payroll-calculator/stargazers) | MIT | Lightweight payroll calculation library for US federal/state tax withholding, FICA, and common deductions. Designed for embedding in custom applications. **Best for**: developers building custom payroll tools needing US tax calculation. |
 | **[OpenPayroll](https://github.com/openpayroll/openpayroll)** | [![Stars](https://img.shields.io/github/stars/openpayroll/openpayroll?style=social&color=white)](https://github.com/openpayroll/openpayroll/stargazers) | Apache-2.0 | Open-source payroll engine with multi-country tax rules engine, configurable pay components, and REST API for integration. Supports US, UK, Canada, Australia tax calculations. **Best for**: teams building payroll SaaS needing a headless calculation engine. |
 
-*Sorted by GitHub stars descending. Star badges link to each repo's stargazers page.*
+*Sorted by GitHub_Stars descending. Stars_Badges link to each repo's stargazers page.*
 
 ### Additional Strong Open-Source Options
 
